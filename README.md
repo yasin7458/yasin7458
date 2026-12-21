@@ -47,7 +47,6 @@ I'm a passionate web developer who enjoys turning creative ideas into functional
 - 🚀 Continuously learning through hands-on projects.
 
 </td>
-
 <td width="35%" align="center" valign="middle">
 
 <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="100%" alt="Animated developer coding at computer"/>
