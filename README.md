@@ -49,7 +49,7 @@ I'm a passionate web developer who enjoys turning creative ideas into functional
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="100%" alt="Animated developer coding at computer"/>
+<img src="https://raw.githubusercontent.com/yasin7458/yasin7458/main/developer-coding.gif" width="100%" alt="Yasin coding animation"/>
 
 </td>
 </tr>
