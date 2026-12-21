@@ -17,8 +17,7 @@
 </div>
 
 ---
-
-<div align="center">
+ <div align="center">
 
 ## `01 // ABOUT ME`
 
@@ -27,6 +26,8 @@
 **Frontend Developer | Aspiring Full Stack Developer**
 
 </div>
+
+<img align="right" width="350" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Animated Developer Coding GIF"/>
 
 I'm passionate about web development, programming and creating user-friendly digital experiences. I enjoy building practical projects, exploring creative animations and continuously improving my development skills.
 
@@ -40,6 +41,8 @@ I'm passionate about web development, programming and creating user-friendly dig
 - 🌐 Integrating REST APIs using Axios.
 - 🧠 Improving programming fundamentals with C, C++ and DSA.
 - 🚀 Learning through practical projects and continuous practice.
+
+<br clear="right"/>
 
 ```javascript
 const yasin = {
@@ -102,7 +105,6 @@ const yasin = {
 
 console.log("Welcome to my coding journey!");
 ```
-
 ---
 
 <div align="center">
