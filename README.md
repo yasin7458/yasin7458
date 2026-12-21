@@ -25,24 +25,46 @@
 
 **Frontend Developer | Aspiring Full Stack Developer**
 
+*Passionate about building modern, responsive and interactive web experiences.*
+
 </div>
 
-<img align="right" width="350" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Animated Developer Coding GIF"/>
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-I'm passionate about web development, programming and creating user-friendly digital experiences. I enjoy building practical projects, exploring creative animations and continuously improving my development skills.
+I'm a passionate web developer who enjoys turning creative ideas into functional digital experiences. I love learning new technologies, solving problems and building practical projects.
 
-- 💻 Building websites using HTML, CSS, JavaScript and React.js.
-- 🎨 Creating responsive interfaces using Bootstrap and Tailwind CSS.
-- ⚡ Developing interactive applications using JavaScript and React Hooks.
-- 🎬 Exploring animations using GSAP and ScrollTrigger.
-- 🛠️ Building backend applications using Node.js and Express.js.
-- 🍃 Working with MongoDB, MongoDB Atlas and JSON Server.
-- 🔐 Practicing JWT authentication and password hashing.
+- 💻 Developing interfaces with HTML, CSS and React.js.
+- 🎨 Designing responsive layouts with Bootstrap and Tailwind CSS.
+- ⚡ Building interactive applications with JavaScript.
+- 🎬 Creating animations using GSAP and ScrollTrigger.
+- 🛠️ Developing backend applications with Node.js and Express.js.
+- 🍃 Working with MongoDB and JSON Server.
+- 🔐 Practicing JWT authentication and bcrypt.
 - 🌐 Integrating REST APIs using Axios.
-- 🧠 Improving programming fundamentals with C, C++ and DSA.
-- 🚀 Learning through practical projects and continuous practice.
+- 🧠 Practicing C, C++ and Data Structures & Algorithms.
+- 🚀 Continuously learning through hands-on projects.
 
-<br clear="right"/>
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="100%" alt="Animated developer coding at computer"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**MY DEVELOPER PHILOSOPHY**
+
+<img src="https://img.shields.io/badge/LEARN-0D1117?style=for-the-badge&logo=bookstack&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/BUILD-0D1117?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
+<img src="https://img.shields.io/badge/IMPROVE-0D1117?style=for-the-badge&logo=rocket&logoColor=00F5FF"/>
+
+</div>
 
 ```javascript
 const yasin = {
@@ -51,44 +73,21 @@ const yasin = {
     role: "Frontend Developer",
 
     frontend: [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "React.js",
-        "Bootstrap",
-        "Tailwind CSS"
+        "HTML5", "CSS3", "JavaScript",
+        "React.js", "Bootstrap", "Tailwind CSS"
     ],
 
-    animation: [
-        "GSAP",
-        "ScrollTrigger"
-    ],
+    animation: ["GSAP", "ScrollTrigger"],
 
-    backend: [
-        "Node.js",
-        "Express.js",
-        "PHP"
-    ],
+    backend: ["Node.js", "Express.js", "PHP"],
 
-    database: [
-        "MongoDB",
-        "MongoDB Atlas",
-        "JSON Server"
-    ],
+    database: ["MongoDB", "MongoDB Atlas", "JSON Server"],
 
-    programming: [
-        "C",
-        "C++",
-        "DSA"
-    ],
+    programming: ["C", "C++", "DSA"],
 
     tools: [
-        "Git",
-        "GitHub",
-        "Postman",
-        "VS Code",
-        "Figma",
-        "Canva"
+        "Git", "GitHub", "Postman",
+        "VS Code", "Figma", "Canva"
     ],
 
     concepts: [
@@ -96,8 +95,7 @@ const yasin = {
         "CRUD Operations",
         "React Hooks",
         "REST API",
-        "JWT Authentication",
-        "Responsive Design"
+        "JWT Authentication"
     ],
 
     motto: "Learn. Build. Improve."
